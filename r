@@ -577,11 +577,11 @@ end)
 create("TextLabel", {
     Size = UDim2.new(1, 0, 0, 16),
     BackgroundTransparency = 1,
-    Font = Enum.Font.Gotham,
+    Font = Enum.Font.Michroma,
     Text = "RADIO — Press [N] to Toggle Menu.",
     TextColor3 = Color3.fromRGB(110, 110, 110),
-    TextSize = 25,
-    TextXAlignment = Enum.TextXAlignment.Left,
+    TextSize = 15,
+    TextXAlignment = Enum.TextXAlignment.Center,
     LayoutOrder = 6
 }, mainFrame)
 
